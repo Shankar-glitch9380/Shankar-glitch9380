@@ -23,3 +23,4 @@ C, C++, Python, Tcl, Verilog, VHDL, ESP32, Arduino, IoT, Sensor Interfacing, PCB
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/shankaragouda-patil-36b8ba420
 - Email: shankarp9380@gmail.com
+- Resume: [Download my resume](Shankaragouda-Patil-Resume.pdf)
